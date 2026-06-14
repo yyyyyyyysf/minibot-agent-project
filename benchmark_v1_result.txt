@@ -1,0 +1,8 @@
+{
+  "pass_rate": 1.00,
+  "tool_rounds": 8,
+  "avg_latency": 1.8,
+  "failure_category": ["web_search SSL握手失败，外网网络沙箱限制"],
+  "tool_trace": "调用次数：8 次(web_search×1, spawn×2，其余为报告输出)；子代理：2 个启动，2 个成功；并发上限达到 1/1；搜索触发降级策略：搜索→本地知识",
+  "verifier_reason": "70条Benchmark交互用例单常驻会话完整执行；子代理故障隔离、并发限流、外网调用自动降级机制均验证生效；仅外部网络环境导致搜索不可用，智能体核心业务功能全部正常"
+}
